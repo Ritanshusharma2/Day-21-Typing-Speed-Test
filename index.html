@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Typing Speed Test</h1>
+      <p class="subtitle">Type the quote below as quickly and accurately as you can.</p>
+
+      <div class="stats">
+        <div class="stat-card">
+          <span class="label">Time</span>
+          <span id="time">0s</span>
+        </div>
+        <div class="stat-card">
+          <span class="label">WPM</span>
+          <span id="wpm">0</span>
+        </div>
+        <div class="stat-card">
+          <span class="label">Accuracy</span>
+          <span id="accuracy">100%</span>
+        </div>
+        <div class="stat-card">
+          <span class="label">Mistakes</span>
+          <span id="mistakes">0</span>
+        </div>
+      </div>
+
+      <div class="quote-box" id="quote"></div>
+
+      <textarea
+        id="input"
+        placeholder="Start typing here..."
+        autocomplete="off"
+        spellcheck="false"
+        disabled
+      ></textarea>
+
+      <div class="actions">
+        <button id="startBtn">Start Test</button>
+        <button id="restartBtn" class="secondary">Restart</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
